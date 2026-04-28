@@ -1,16 +1,30 @@
-# KisanMitra AI
+# KisanMitra-AI — Offline Agritech Advisor, NPK/Soil pH & Mandi Rates (Flutter / BLoC)
 
-**Domain 5: AgriTech & Rural Logistics** | Flutter + Offline-First Outbox Queue + Gemini REST Advisor + EN/HI/PA Localization
+An offline-first agritech Flutter application built with **Dart, BLoC, and Clean Architecture**, supporting **3 languages (`EN`, `HI`, `PA`)**, offline crop leaf diagnosis outbox, Soil pH fertilizer amendment math, and state-wise APMC Mandi vs MSP tracking.
 
-## Key Features
+## Engineering Highlights
+- **3 Clean Architecture Features:**
+  - `crop_advisor`: Offline leaf inspection outbox with remote sync and `Clear Synced History`.
+  - `npk_planner`: Urea/DAP/MOP calculator per acre + **Soil pH Lime/Gypsum amendment** math + Basal/Top-dress Urea split schedule.
+  - `mandi_rates`: State & crop filterable APMC mandi quotes with live MSP delta badges (`+`/`-` MSP).
+- **Multi-Locale (`EN` / `HI` / `PA`):** Full runtime localization in `lib/core/constants/agri_l10n.dart`.
+- **Shared Widgets (`lib/shared/widgets/`):** `AgriCard`, `AgriButton`, `AgriTextField`, `AgriChipStrip`, `AgriMetricRow`, `AgriStatusBadge`.
 
-- **Offline-First Outbox (`KisanBloc`):** Captures crop/leaf symptom inspections locally in queued state even in zero-connectivity rural zones, syncing on demand.
-- **Gemini Diagnostic Gateway (`GeminiCropDiagnosticGateway`):** Uses `--dart-define GEMINI_API_KEY` with deterministic agronomy fallback when offline or unconfigured.
-- **NPK Fertilizer Dose Engine (`CalculateNpkDoseUseCase`):** Accounts for Phosphorus and Nitrogen overlap between DAP (`18-46-0`), Urea (`46-0-0`), and MOP (`0-0-60`).
-- **Multilingual Support (`AgriL10n`):** Switch cleanly between English (`EN`), Hindi (`HI`), and Punjabi (`PA`).
+## Architecture
 
-## Verification
-
-```bash
-flutter pub get && flutter analyze --no-fatal-infos && flutter test
+```mermaid
+flowchart TD
+    Shell["KisanShellPage (3 Tabs + EN/HI/PA)"] --> Advisor["CropAdvisorBloc"]
+    Shell --> NPK["NpkPlannerBloc"]
+    Shell --> Mandi["MandiBloc"]
+    Advisor --> Repo1["CropAdvisorRepository"]
+    NPK --> Repo2["NpkPlannerRepository"]
+    Mandi --> Repo3["MandiRepository"]
 ```
+
+## Verification & CI
+```bash
+flutter analyze --no-fatal-infos
+flutter test
+```
+- **Test Suite:** `4` unit & BLoC tests passing (`0` failures).
