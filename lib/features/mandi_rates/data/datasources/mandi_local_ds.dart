@@ -16,6 +16,8 @@ class SeededMandiLocalDataSource implements MandiLocalDataSource {
       modalPricePerQuintal: 2380,
       mspPerQuintal: 2275,
       arrivalsTonnes: 420,
+      latitude: 30.7046,
+      longitude: 76.2218,
     ),
     MandiRateModel(
       id: 'm2',
@@ -25,6 +27,8 @@ class SeededMandiLocalDataSource implements MandiLocalDataSource {
       modalPricePerQuintal: 2410,
       mspPerQuintal: 2300,
       arrivalsTonnes: 315,
+      latitude: 29.6857,
+      longitude: 76.9905,
     ),
     MandiRateModel(
       id: 'm3',
@@ -34,6 +38,8 @@ class SeededMandiLocalDataSource implements MandiLocalDataSource {
       modalPricePerQuintal: 7050,
       mspPerQuintal: 7121,
       arrivalsTonnes: 145,
+      latitude: 30.2110,
+      longitude: 74.9455,
     ),
     MandiRateModel(
       id: 'm4',
@@ -43,6 +49,8 @@ class SeededMandiLocalDataSource implements MandiLocalDataSource {
       modalPricePerQuintal: 2290,
       mspPerQuintal: 2225,
       arrivalsTonnes: 260,
+      latitude: 25.2138,
+      longitude: 75.8648,
     ),
     MandiRateModel(
       id: 'm5',
@@ -52,6 +60,8 @@ class SeededMandiLocalDataSource implements MandiLocalDataSource {
       modalPricePerQuintal: 2450,
       mspPerQuintal: 2275,
       arrivalsTonnes: 390,
+      latitude: 22.7196,
+      longitude: 75.8577,
     ),
     MandiRateModel(
       id: 'm6',
@@ -61,6 +71,8 @@ class SeededMandiLocalDataSource implements MandiLocalDataSource {
       modalPricePerQuintal: 2180,
       mspPerQuintal: 2225,
       arrivalsTonnes: 190,
+      latitude: 27.5530,
+      longitude: 76.6346,
     ),
   ];
 

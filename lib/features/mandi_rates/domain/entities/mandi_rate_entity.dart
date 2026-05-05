@@ -9,6 +9,8 @@ class MandiRateEntity extends Equatable {
   final double modalPricePerQuintal;
   final double mspPerQuintal;
   final double arrivalsTonnes;
+  final double latitude;
+  final double longitude;
 
   const MandiRateEntity({
     required this.id,
@@ -18,6 +20,8 @@ class MandiRateEntity extends Equatable {
     required this.modalPricePerQuintal,
     required this.mspPerQuintal,
     required this.arrivalsTonnes,
+    this.latitude = 0,
+    this.longitude = 0,
   });
 
   double get mspDelta => modalPricePerQuintal - mspPerQuintal;
@@ -32,5 +36,7 @@ class MandiRateEntity extends Equatable {
         modalPricePerQuintal,
         mspPerQuintal,
         arrivalsTonnes,
+        latitude,
+        longitude,
       ];
 }
