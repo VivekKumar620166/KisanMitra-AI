@@ -24,6 +24,7 @@ class KisanMitraApp extends StatelessWidget {
         BlocProvider.value(value: deps.advisorBloc),
         BlocProvider.value(value: deps.npkBloc),
         BlocProvider.value(value: deps.mandiBloc),
+        BlocProvider.value(value: deps.outboxBloc),
       ],
       child: MaterialApp(
         title: const AgriL10n(AgriLocale.en).appTitle,
