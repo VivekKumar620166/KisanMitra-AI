@@ -7,5 +7,6 @@ class AgriEnvConfig {
   );
 
   static const String geminiApiKey = String.fromEnvironment('GEMINI_API_KEY', defaultValue: '');
+  static const String syncEndpoint = String.fromEnvironment('KISAN_SYNC_ENDPOINT', defaultValue: '');
   static const Duration apiTimeout = Duration(seconds: 8);
 }
