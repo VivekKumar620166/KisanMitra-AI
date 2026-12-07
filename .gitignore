@@ -6,4 +6,5 @@ build/
 .env
 *.iml
 .DS_Store
+.cursorrules
 pubspec.lock

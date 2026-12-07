@@ -1,6 +1,0 @@
-# KisanMitra-AI Project Guidelines
-
-- Keep API endpoint and optional key read strictly via `--dart-define` (`AgriEnvConfig`).
-- Queue crop/leaf diagnostics locally in `OutboxSyncQueue` before attempting remote Gemini/Genkit REST upload.
-- Keep NPK fertilizer dose math inside pure Dart `CalculateNpkDoseUseCase` with 100% unit test coverage.
-- Support English (`en`), Hindi (`hi`), and Punjabi (`pa`) strings via `AgriL10n`.
